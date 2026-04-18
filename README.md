@@ -75,3 +75,14 @@ Average Work-Life Balance score: 2.76 / 4 — signaling room for HR intervention
 | **Statistical Method** | Expected vs. Observed Frequency (Chi-square style) |
 | **Visualization** | Bar Charts · Pie Charts · KPI Cards · Conditional Formatting |
 | **Dashboard Design** | Multi-sheet layout · Executive-ready reporting |
+---
+
+##  Business Impact
+
+-  Identifies **high-risk attrition profiles** enabling proactive retention planning
+-  Supports **cost-to-hire reduction** by targeting root causes of employee churn
+-  Replaces manual HR reporting with **automated PivotTable modeling**
+-  Provides **segmented workforce intelligence** across demographics and job factors
+-  Delivers **executive-ready KPI dashboards** for HR leadership and C-suite reporting
+
+---
